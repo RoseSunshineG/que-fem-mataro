@@ -46,26 +46,27 @@
    }
   },
   {
-   "t": "English Stand Up Comedy",
+   "t": "Wednesday Witness Vol. 9 – English Stand Up Comedy",
    "d": "2026-12-02",
    "h": "20:00",
    "v": "La Forzuda Pizza i Circ, Carrer de Sant Pere, 31",
    "b": "centre",
    "c": "escena",
    "k": false,
-   "u": "https://www.instagram.com/laforzudapizzaicirc/",
-   "s": "La Forzuda Pizza i Circ",
+   "u": "https://www.instagram.com/maresmecomedy/",
+   "s": "Maresme Comedy",
    "tt": {
-    "es": "English Stand Up Comedy",
-    "en": "English Stand Up Comedy",
-    "fr": "English Stand Up Comedy"
+    "es": "Wednesday Witness Vol. 9 – Stand-up en inglés",
+    "en": "Wednesday Witness Vol. 9 – English Stand Up Comedy",
+    "fr": "Wednesday Witness Vol. 9 – Stand-up en anglais"
    },
    "x": {
-    "ca": "Nit de stand-up comedy en anglès.",
-    "es": "Noche de stand-up comedy en inglés.",
-    "en": "A night of stand-up comedy in English.",
-    "fr": "Soirée de stand-up en anglais."
-   }
+    "ca": "L'únic xou de comèdia en anglès del Maresme. Presenta Marcel Bieder, amb Owen Colgan, Niamh Gleeson, Maximilian Lockwood, Ahmed i Isaac Kertz. Reserves: 640 373 492.",
+    "es": "El único show de comedia en inglés del Maresme. Presenta Marcel Bieder, con Owen Colgan, Niamh Gleeson, Maximilian Lockwood, Ahmed e Isaac Kertz. Reservas: 640 373 492.",
+    "en": "The only English comedy show in the Maresme. Hosted by Marcel Bieder, with Owen Colgan, Niamh Gleeson, Maximilian Lockwood, Ahmed and Isaac Kertz. Bookings: +34 640 373 492.",
+    "fr": "Le seul spectacle d'humour en anglais du Maresme. Présenté par Marcel Bieder, avec Owen Colgan, Niamh Gleeson, Maximilian Lockwood, Ahmed et Isaac Kertz. Réservations : +34 640 373 492."
+   },
+   "p": "10 €"
   },
   {
    "t": "Robafaves Open Mic Comèdia (taquilla inversa)",
