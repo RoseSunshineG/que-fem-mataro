@@ -3,22 +3,6 @@
  "plone:culturamataro": [],
  "plone:entitats": [
   {
-   "t": "Es busquen patrocinadors pel Torneig Solidari de Dards",
-   "d": "2026-10-28",
-   "h": "18:00",
-   "v": "AV de Cirera",
-   "b": "molins",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/es-busquen-patrocinadors-pel-torneig-solidari-de-dards",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "En benefici de l'associació Catalana Síndrome X Fràgil"
-   },
-   "e": "2026-11-28"
-  },
-  {
    "t": "Exposició d'olis",
    "d": "2026-11-01",
    "h": "09:00",
@@ -33,22 +17,6 @@
     "ca": ""
    },
    "e": "2026-11-30"
-  },
-  {
-   "t": "Exposició de pintura, escultura i fotografia",
-   "d": "2026-11-13",
-   "h": "",
-   "v": "Centre Cívic Espai Gatassa (C. de Josep Monserrat Cuadrada",
-   "b": "cerda",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/exposicio-de-pintura-escultura-i-fotografia",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-11-28"
   },
   {
    "t": "Exposició «Vides Diverses»",
@@ -81,51 +49,6 @@
     "ca": ""
    },
    "e": "2027-01-12"
-  },
-  {
-   "t": "Caminem per Nosaltres",
-   "d": "2026-11-28",
-   "h": "09:00",
-   "v": "Pàrquing de Cerdanyola (damunt l'escola Camí del Cros)",
-   "b": "cerda",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/caminem-per-nosaltres-18",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Cuidar-nos per cuidar. Lluitem per la fibromiàlgia i la fatiga crònica",
-   "d": "2026-11-28",
-   "h": "18:00",
-   "v": "Teatre Monumental- La Riera",
-   "b": "centre",
-   "c": "musica",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/cuidar-nos-per-cuidar-lluitem-per-la-fibromialgia-i-la-fatiga-cronica",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Festival de música i ball"
-   }
-  },
-  {
-   "t": "Teatre \"Gente Bien\" de Santiago Rusiñol",
-   "d": "2026-11-28",
-   "h": "18:00",
-   "v": "FOMENT MATARONI-C/ Nou",
-   "b": "diversos",
-   "c": "escena",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/teatre-gente-bien-de-santiago-rusinol",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Discconcert",
@@ -674,36 +597,6 @@
     "ca": ""
    },
    "e": "2026-12-22"
-  },
-  {
-   "t": "Ball dissabtes",
-   "d": "2026-11-28",
-   "h": "16:00",
-   "v": "Centre Cívic Espai Gatassa",
-   "b": "cerda",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy41_of_ball-dissabtes",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Balls de saló",
-   "d": "2026-11-28",
-   "h": "17:15",
-   "v": "Centre Cívic Rocafonda",
-   "b": "roca",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy9_of_balls-de-salo-1",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Ioga",
@@ -5159,24 +5052,39 @@
    "x": {
     "ca": ""
    }
-  }
- ],
- "diba:actesbiblioteques": [
+  },
   {
-   "t": "Bibliolab. El joc del samurai, paisatge d’equilibri",
-   "d": "2026-11-28",
-   "h": "11:00",
-   "v": "Biblioteca Antoni Comas",
-   "b": "roca",
-   "c": "biblio",
-   "k": true,
+   "t": "Curs de monitora Mataró hivern",
+   "d": "2027-01-04",
+   "h": "10:00",
+   "v": "Centre Cívic Cabot i Barba",
+   "b": "centre",
+   "c": "taller",
+   "k": false,
    "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_bibliolab_el-joc-del-samurai-paisatge-d-equilibri",
-   "s": "Biblioteques de Mataró",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy_of_curs-de-monitora-mataro-hivern",
+   "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
    }
   },
+  {
+   "t": "Mindfulness",
+   "d": "2027-01-04",
+   "h": "10:15",
+   "v": "Centre Cívic Cabot i Barba",
+   "b": "centre",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy29_of_mindfulness-2",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  }
+ ],
+ "diba:actesbiblioteques": [
   {
    "t": "DONES SUPERVIVENTS",
    "d": "2026-11-02",
