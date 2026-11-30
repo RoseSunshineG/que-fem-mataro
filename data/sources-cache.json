@@ -19,6 +19,22 @@
    "e": "2026-11-30"
   },
   {
+   "t": "Exposició \"Solituds\" de Santi Clavell",
+   "d": "2026-11-06",
+   "h": "",
+   "v": "Col·legi de l'Arquitectura Tècnica de Barcelona (CATEB) (Pl. de Can Xammar",
+   "b": "diversos",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/exposicio-solituds-de-santi-clavell",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   },
+   "e": "2026-12-06"
+  },
+  {
    "t": "Exposició «Vides Diverses»",
    "d": "2026-11-23",
    "h": "09:00",
@@ -49,21 +65,6 @@
     "ca": ""
    },
    "e": "2027-01-12"
-  },
-  {
-   "t": "Discconcert",
-   "d": "2026-11-29",
-   "h": "17:00",
-   "v": "Carrer Serra i Moret",
-   "b": "diversos",
-   "c": "musica",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/discconcert-1",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Oci inclusiu"
-   }
   },
   {
    "t": "Cafè i Salut:  Molins-Cirera et cuida",
@@ -124,6 +125,22 @@
    "x": {
     "ca": ""
    }
+  },
+  {
+   "t": "VOLUNTARIAT PER LA LLENGUA (VxL)",
+   "d": "2026-12-03",
+   "h": "",
+   "v": "CNL del Maresme",
+   "b": "diversos",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/voluntariat-per-la-llengua-vxl",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "Fes-te voluntari lingüístic i ajuda les persones que aprenen a parlar en català!"
+   },
+   "e": "2026-12-04"
   },
   {
    "t": "Xerrada: Dolor i Analgèsics",
@@ -290,6 +307,21 @@
    "s": "Agenda d'entitats",
    "x": {
     "ca": "Futbol Mascuí i Femení // La lliga 2026-27."
+   }
+  },
+  {
+   "t": "Letras que suenan",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "v": "Centre Cívic Espai Gatassa (C. de Josep Monserrat Cuadrada",
+   "b": "cerda",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/letras-que-suenan",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
    }
   },
   {
@@ -563,6 +595,21 @@
    "s": "Agenda d'entitats",
    "x": {
     "ca": "3a edició de l'Escola de Salut de Pediatria"
+   }
+  },
+  {
+   "t": "Caminem per Nosaltres",
+   "d": "2027-02-27",
+   "h": "09:00",
+   "v": "Pàrquing de Cerdanyola (damunt l'escola Camí del Cros)",
+   "b": "cerda",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/caminem-per-nosaltres-19",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
    }
   },
   {

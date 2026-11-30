@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T13:27+00:00",
+ "updated": "2026-11-30T15:32+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-11-29T13:27+00:00"
+   "at": "2026-11-30T15:32+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,28 +24,28 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 38,
-   "at": "2026-11-29T13:27+00:00"
+   "n": 41,
+   "at": "2026-11-30T15:32+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-11-29T13:27+00:00"
+   "at": "2026-11-30T15:32+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
    "n": 25,
-   "at": "2026-11-29T13:27+00:00"
+   "at": "2026-11-30T15:32+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-11-29T13:27+00:00"
+   "at": "2026-11-30T15:32+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 0,
-   "at": "2026-11-29T13:27+00:00"
+   "at": "2026-11-30T15:32+00:00"
   }
  },
  "events": [
@@ -114,6 +114,22 @@
    "e": "2026-11-30"
   },
   {
+   "t": "Exposició \"Solituds\" de Santi Clavell",
+   "d": "2026-11-06",
+   "h": "",
+   "v": "Col·legi de l'Arquitectura Tècnica de Barcelona (CATEB) (Pl. de Can Xammar",
+   "b": "diversos",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/exposicio-solituds-de-santi-clavell",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   },
+   "e": "2026-12-06"
+  },
+  {
    "t": "Exposició «Vides Diverses»",
    "d": "2026-11-23",
    "h": "09:00",
@@ -144,21 +160,6 @@
     "ca": ""
    },
    "e": "2027-01-12"
-  },
-  {
-   "t": "Discconcert",
-   "d": "2026-11-29",
-   "h": "17:00",
-   "v": "Carrer Serra i Moret",
-   "b": "diversos",
-   "c": "musica",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/discconcert-1",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Oci inclusiu"
-   }
   },
   {
    "t": "Cafè i Salut:  Molins-Cirera et cuida",
@@ -363,6 +364,22 @@
     "fr": "Le seul spectacle d'humour en anglais du Maresme. Présenté par Marcel Bieder, avec Owen Colgan, Niamh Gleeson, Maximilian Lockwood, Ahmed et Isaac Kertz. Réservations : +34 640 373 492."
    },
    "p": "10 €"
+  },
+  {
+   "t": "VOLUNTARIAT PER LA LLENGUA (VxL)",
+   "d": "2026-12-03",
+   "h": "",
+   "v": "CNL del Maresme",
+   "b": "diversos",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/voluntariat-per-la-llengua-vxl",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "Fes-te voluntari lingüístic i ajuda les persones que aprenen a parlar en català!"
+   },
+   "e": "2026-12-04"
   },
   {
    "t": "Xerrada: Dolor i Analgèsics",
@@ -660,6 +677,21 @@
     "fr": "Un spectacle de mentalisme qui joue avec l'esprit du public."
    },
    "p": null
+  },
+  {
+   "t": "Letras que suenan",
+   "d": "2026-12-09",
+   "h": "16:00",
+   "v": "Centre Cívic Espai Gatassa (C. de Josep Monserrat Cuadrada",
+   "b": "cerda",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/letras-que-suenan",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   }
   },
   {
    "t": "Taller de Poesia",
@@ -1193,6 +1225,21 @@
    "s": "Agenda d'entitats",
    "x": {
     "ca": "3a edició de l'Escola de Salut de Pediatria"
+   }
+  },
+  {
+   "t": "Caminem per Nosaltres",
+   "d": "2027-02-27",
+   "h": "09:00",
+   "v": "Pàrquing de Cerdanyola (damunt l'escola Camí del Cros)",
+   "b": "cerda",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/caminem-per-nosaltres-19",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
    }
   }
  ],
