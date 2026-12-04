@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T03:53+00:00",
+ "updated": "2026-12-04T05:17+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-03T03:53+00:00"
+   "at": "2026-12-04T05:17+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,28 +24,28 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 36,
-   "at": "2026-12-03T03:53+00:00"
+   "n": 32,
+   "at": "2026-12-04T05:17+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-03T03:53+00:00"
+   "at": "2026-12-04T05:17+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
-   "n": 18,
-   "at": "2026-12-03T03:53+00:00"
+   "n": 20,
+   "at": "2026-12-04T05:17+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-03T03:53+00:00"
+   "at": "2026-12-04T05:17+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-03T03:53+00:00"
+   "at": "2026-12-04T05:17+00:00"
   }
  },
  "events": [
@@ -144,127 +144,6 @@
     "ca": ""
    },
    "e": "2027-01-13"
-  },
-  {
-   "t": "Xerrada: Dolor i Analgèsics",
-   "d": "2026-12-03",
-   "h": "17:00",
-   "v": "Casal C.C.Jaume Terradas",
-   "b": "diversos",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/dolor-i-analgesics",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "ReVIU al Centre Cívic Pla d'en Boet",
-   "d": "2026-12-03",
-   "h": "17:30",
-   "v": "Centre Cívic Pla d'en Boet",
-   "b": "boet",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/copy6_of_reviu-al-centre-civic-rocafonda-4",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Taller d'autoreparació d'aparells elèctrics i electrònics"
-   }
-  },
-  {
-   "t": "Obertura al canvi. L'art de viure el present",
-   "d": "2026-12-03",
-   "h": "18:00",
-   "v": "Centre Cívic Espai Gatassa (C. de Josep Monserrat Cuadrada",
-   "b": "cerda",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/obertura-al-canvi-lart-de-viure-el-present-2",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Lletres amb ploma",
-   "d": "2026-12-03",
-   "h": "18:30",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": false,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/ci-fi-club-c%C3%B2pia-",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Taula rodona sobre NOMA, les malalties oblidades i el dret a la salut",
-   "d": "2026-12-03",
-   "h": "18:30",
-   "v": "Biblioteca Antoni Comas",
-   "b": "roca",
-   "c": "biblio",
-   "k": false,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_taula-rodona-noma-malalties-oblidades",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Robafaves Open Mic Comèdia (taquilla inversa)",
-   "d": "2026-12-03",
-   "h": "20:00",
-   "v": "La Forzuda Pizza i Circ, Carrer de Sant Pere, 31",
-   "b": "centre",
-   "c": "escena",
-   "k": false,
-   "u": "https://www.instagram.com/laforzudapizzaicirc/",
-   "s": "La Forzuda Pizza i Circ",
-   "tt": {
-    "es": "Robafaves Open Mic Comedia (taquilla inversa)",
-    "en": "Robafaves Comedy Open Mic (pay what you want)",
-    "fr": "Robafaves Open Mic Comédie (prix libre)"
-   },
-   "x": {
-    "ca": "Micròfon obert de comèdia. Pagues el que vulguis en acabar.",
-    "es": "Micrófono abierto de comedia. Pagas lo que quieras al final.",
-    "en": "Comedy open mic. Pay what you want at the end.",
-    "fr": "Scène ouverte de comédie. Vous payez ce que vous voulez à la fin."
-   },
-   "p": "Taquilla inversa"
-  },
-  {
-   "t": "Xup-xup Sound | Concert de Carles Sanahuja i Ivette Villà",
-   "d": "2026-12-03",
-   "h": "21:00",
-   "v": "Cafè de Mar, Carrer de Santa Rita, 1",
-   "b": "centre",
-   "c": "musica",
-   "k": false,
-   "u": "https://cafedemar.cat/",
-   "s": "Cafè de Mar",
-   "tt": {
-    "es": "Xup-xup Sound | Concierto de Carles Sanahuja e Ivette Villà",
-    "en": "Xup-xup Sound | Carles Sanahuja & Ivette Villà live",
-    "fr": "Xup-xup Sound | Concert de Carles Sanahuja et Ivette Villà"
-   },
-   "x": {
-    "ca": "Concert en directe dins del cicle Xup-xup Sound del Cafè de Mar.",
-    "es": "Concierto en directo dentro del ciclo Xup-xup Sound del Cafè de Mar.",
-    "en": "Live concert in Cafè de Mar's Xup-xup Sound series.",
-    "fr": "Concert live dans le cycle Xup-xup Sound du Cafè de Mar."
-   },
-   "p": null
   },
   {
    "t": "Arcana",
@@ -429,6 +308,21 @@
    "p": null
   },
   {
+   "t": "Intercanvi de cromos",
+   "d": "2026-12-06",
+   "h": "10:00",
+   "v": "Casa de la Palmera: C",
+   "b": "diversos",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/copy_of_intercanvi-de-cromos-7",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
    "t": "Letras que suenan",
    "d": "2026-12-09",
    "h": "16:00",
@@ -494,6 +388,21 @@
    "s": "Agenda d'entitats",
    "x": {
     "ca": "Conversem, compartim i ens cuidem"
+   }
+  },
+  {
+   "t": "Conferència: Memòria viva de la ciutat: El protestantisme a Mataró",
+   "d": "2026-12-11",
+   "h": "19:30",
+   "v": "Nau Gaudí",
+   "b": "centre",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/conferencia-memoria-viva-de-la-ciutat-el-protestantisme-a-mataro",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
    }
   },
   {
@@ -801,6 +710,21 @@
    "p": null
   },
   {
+   "t": "Presentació de llibre: Veus des d’una guerra",
+   "d": "2026-12-21",
+   "h": "18:00",
+   "v": "Biblioteca Antoni Comas",
+   "b": "roca",
+   "c": "biblio",
+   "k": false,
+   "p": null,
+   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_presentacio_llibre_veus-guerra",
+   "s": "Biblioteques de Mataró",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
    "t": "CI-FI Club",
    "d": "2026-12-21",
    "h": "18:30",
@@ -855,6 +779,21 @@
    "e": "2026-12-23"
   },
   {
+   "t": "BACenJOC",
+   "d": "2026-12-22",
+   "h": "17:00",
+   "v": "Biblioteca Antoni Comas",
+   "b": "roca",
+   "c": "biblio",
+   "k": true,
+   "p": null,
+   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_bacenjoc_22-desembre-26",
+   "s": "Biblioteques de Mataró",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
    "t": "Contes de Nadal",
    "d": "2026-12-22",
    "h": "17:30",
@@ -864,6 +803,21 @@
    "k": true,
    "p": null,
    "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/hora-del-conte-especial-c%C3%B2pia-",
+   "s": "Biblioteques de Mataró",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "BACenJOC",
+   "d": "2026-12-23",
+   "h": "17:00",
+   "v": "Biblioteca Antoni Comas",
+   "b": "roca",
+   "c": "biblio",
+   "k": true,
+   "p": null,
+   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_bacenjoc_23-desembre-26",
    "s": "Biblioteques de Mataró",
    "x": {
     "ca": ""
@@ -884,6 +838,22 @@
     "ca": ""
    },
    "e": "2026-12-30"
+  },
+  {
+   "t": "BACenJOC",
+   "d": "2026-12-29",
+   "h": "17:00",
+   "v": "Biblioteca Antoni Comas",
+   "b": "roca",
+   "c": "biblio",
+   "k": true,
+   "p": null,
+   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_bacenjoc_28-desembre-26",
+   "s": "Biblioteques de Mataró",
+   "x": {
+    "ca": ""
+   },
+   "e": "2026-12-28"
   },
   {
    "t": "Missió Nadal: crea el teu robot!",
@@ -948,6 +918,36 @@
    "e": "2027-01-07"
   },
   {
+   "t": "Grup d'ajuda mutua de familiars",
+   "d": "2027-01-07",
+   "h": "18:00",
+   "v": "Centre Cívic Cabot i Barba",
+   "b": "centre",
+   "c": "familia",
+   "k": true,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy7_of_grup-dajuda-mutua-de-familiars",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Taller art de viure",
+   "d": "2027-01-07",
+   "h": "18:00",
+   "v": "Centre Cívic Espai Gatassa",
+   "b": "cerda",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy6_of_taller-art-de-viure",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
    "t": "Que ens preocupa dels nostres nens",
    "d": "2027-01-12",
    "h": "09:30",
@@ -957,6 +957,21 @@
    "k": true,
    "p": null,
    "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy_of_que-ens-preocupa-dels-nostres-nens",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Gimnàstica de manteniment",
+   "d": "2027-01-13",
+   "h": "09:00",
+   "v": "Centre Cívic Rocafonda",
+   "b": "roca",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy75_of_gimnastica-de-manteniment-2",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1857,7 +1872,7 @@
    "b": "cerda",
    "c": "cultura",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy51_of_mitja-i-ganxet-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy52_of_mitja-i-ganxet-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1871,7 +1886,7 @@
    "b": "boet",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy3_of_ioga-3",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy6_of_ioga-3",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": "Exercicis terapèutics de Ioga"
@@ -1899,7 +1914,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy25_of_tai-chi",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy26_of_tai-chi",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1913,7 +1928,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy24_of_taller-de-ball-en-linea",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy25_of_taller-de-ball-en-linea",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1927,7 +1942,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy14_of_pachwork-avancat",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy15_of_pachwork-avancat",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1941,7 +1956,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy19_of_cursos-de-catala-de-cnl",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy20_of_cursos-de-catala-de-cnl",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1955,21 +1970,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy31_of_classes-de-ball-coutry",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Grup d'ajuda mutua de familiars",
-   "wd": 4,
-   "h": "18:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "familia",
-   "k": true,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy6_of_grup-dajuda-mutua-de-familiars",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy32_of_classes-de-ball-coutry",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1983,21 +1984,7 @@
    "b": "molins",
    "c": "cultura",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy57_of_obrador-poli-art-molins",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Taller art de viure",
-   "wd": 4,
-   "h": "18:00",
-   "v": "Centre Cívic Espai Gatassa",
-   "b": "cerda",
-   "c": "taller",
-   "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy5_of_taller-art-de-viure",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy58_of_obrador-poli-art-molins",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2011,7 +1998,7 @@
    "b": "boet",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy8_of_formacio",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_formacio",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2025,7 +2012,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy80_of_ball-urba-infantil",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy81_of_ball-urba-infantil",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2039,7 +2026,7 @@
    "b": "boet",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_sevillanes",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy3_of_sevillanes",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": "Curs per aprendre a ballar Sevillanes setmanal dijous"
@@ -2053,7 +2040,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy15_of_ioga-6",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy16_of_ioga-6",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2067,7 +2054,7 @@
    "b": "diversos",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy9_of_sevillanes-per-a-adults",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy3_of_sevillanes-per-a-adults",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2081,7 +2068,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy9_of_baile-de-zumba",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_baile-de-zumba",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2095,7 +2082,7 @@
    "b": "boet",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy7_of_gimnastica-2",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_gimnastica-2",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": "Exercicis de gimnàstica"
@@ -2279,20 +2266,6 @@
    "k": false,
    "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy5_of_curs-de-monitora-mataro-hivern",
    "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Intercanvi de cromos",
-   "wd": 0,
-   "h": "10:00",
-   "v": "Casa de la Palmera: C",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "u": "https://entitatsmataro.cat/agenda/copy_of_intercanvi-de-cromos-7",
-   "s": "Agenda d'entitats",
    "x": {
     "ca": ""
    }
