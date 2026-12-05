@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T05:17+00:00",
+ "updated": "2026-12-05T13:26+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-04T05:17+00:00"
+   "at": "2026-12-05T13:26+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -23,29 +23,40 @@
    ]
   },
   "plone:entitats": {
-   "ok": true,
-   "n": 32,
-   "at": "2026-12-04T05:17+00:00"
+   "ok": false,
+   "n": 30,
+   "at": "2026-12-04T05:17+00:00",
+   "err": [
+    "https://entitatsmataro.cat restapi → HTTPError: HTTP Error 404: Not Found",
+    "https://entitatsmataro.cat ics → TimeoutError: The read operation timed out",
+    "https://entitatsmataro.cat rss → HTTPError: HTTP Error 404: Not Found",
+    "https://www.entitatsmataro.cat restapi → HTTPError: HTTP Error 404: Not Found",
+    "https://www.entitatsmataro.cat ics → TimeoutError: The read operation timed out",
+    "https://www.entitatsmataro.cat rss → HTTPError: HTTP Error 404: Not Found",
+    "https://entitatsmataro.cat/agenda restapi → HTTPError: HTTP Error 404: Not Found",
+    "https://entitatsmataro.cat/agenda ics → TimeoutError: The read operation timed out",
+    "https://entitatsmataro.cat/agenda rss → HTTPError: HTTP Error 404: Not Found"
+   ]
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-04T05:17+00:00"
+   "at": "2026-12-05T13:26+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
-   "n": 20,
-   "at": "2026-12-04T05:17+00:00"
+   "n": 18,
+   "at": "2026-12-05T13:26+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-04T05:17+00:00"
+   "at": "2026-12-05T13:26+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-04T05:17+00:00"
+   "at": "2026-12-05T13:26+00:00"
   }
  },
  "events": [
@@ -178,21 +189,6 @@
    "e": "2026-12-22"
   },
   {
-   "t": "Xerrada informativa per a les persones usàries del CAP Rocafonda al Centre Cívic Rocafonda",
-   "d": "2026-12-04",
-   "h": "11:00",
-   "v": "Mataró",
-   "b": "diversos",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/xerrada-informativa-per-a-les-persones-usaries-del-cap-rocafonda-al-centre-civic-rocafonda",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Coneix com funciona l’atenció a la ciutadania del CAP Rocafonda i el paper dels professionals administratius en l’acompanyament a la teva salut."
-   }
-  },
-  {
    "t": "Càpsules TIC. Informàtica per a adults",
    "d": "2026-12-04",
    "h": "12:00",
@@ -207,51 +203,6 @@
     "ca": ""
    },
    "e": "2026-12-18"
-  },
-  {
-   "t": "Circ amb tots els sentits",
-   "d": "2026-12-04",
-   "h": "17:30",
-   "v": "Teatre del Cafè Nou; Carrer de la Riera 123",
-   "b": "centre",
-   "c": "escena",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/circ-amb-tots-els-sentits-1",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Club dels Setciències",
-   "d": "2026-12-04",
-   "h": "17:30",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": false,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/gomet-blau-desembre-c%C3%B2pia-",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Laboratori de lectura: Missió ODS. Un missatge per canviar el món",
-   "d": "2026-12-04",
-   "h": "18:00",
-   "v": "Biblioteca Antoni Comas",
-   "b": "roca",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_laboratori_missio-ods",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Voluntariat per la llengua (VxL)",
@@ -2110,7 +2061,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy9_of_balls-en-linia-3",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_balls-en-linia-3",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2124,7 +2075,7 @@
    "b": "molins",
    "c": "escena",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy132_of_creacio-despectacles-de-teatre",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_creacio-despectacles-de-teatre",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2138,7 +2089,7 @@
    "b": "cerda",
    "c": "musica",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy52_of_coral",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy53_of_coral",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2152,7 +2103,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy19_of_reforc-de-catala-i-arab",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy41_of_reforc-de-catala-i-arab",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2166,7 +2117,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy17_of_classes-de-conversa-dangles-nivell-avancat",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy18_of_classes-de-conversa-dangles-nivell-avancat",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2180,7 +2131,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy32_of_mindfulness-para-la-salud-i-el-bienestar",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy33_of_mindfulness-para-la-salud-i-el-bienestar",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
