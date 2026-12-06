@@ -99,36 +99,6 @@
    "e": "2026-12-06"
   },
   {
-   "t": "Visita guiada accessible a la Nau Gaudí",
-   "d": "2026-12-05",
-   "h": "17:00",
-   "v": "C de la Cooperativa",
-   "b": "diversos",
-   "c": "escena",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/visita-guiada-accessible-a-la-nau-gaudi-2",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Cicle de música de cambra La Modesta",
-   "d": "2026-12-05",
-   "h": "18:30",
-   "v": "Ateneu",
-   "b": "centre",
-   "c": "musica",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/cicle-de-musica-de-cambra-la-modesta-temporada-v-1",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Temporada V"
-   }
-  },
-  {
    "t": "Intercanvi de cromos",
    "d": "2026-12-06",
    "h": "10:00",
@@ -168,6 +138,21 @@
    "k": false,
    "p": null,
    "u": "https://entitatsmataro.cat/agenda/letras-que-suenan",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Reunió Informativa Renovació de la xarxa de clavegueram i reurbanització del carrer de Josep M. Pellicer",
+   "d": "2026-12-10",
+   "h": "18:30",
+   "v": "CFA Can Noè",
+   "b": "diversos",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/reunio-informativa-renovacio-de-la-xarxa-de-clavegueram-i-reurbanitzacio-del-carrer-de-josep-m-pellicer",
    "s": "Agenda d'entitats",
    "x": {
     "ca": ""
@@ -372,6 +357,21 @@
    }
   },
   {
+   "t": "Cafè i Salut: Molins-Cirera et cuida",
+   "d": "2027-02-02",
+   "h": "09:30",
+   "v": "Centre Cívic Molins",
+   "b": "molins",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/cafe-i-salut-molins-cirera-et-cuida-11",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "Parlem de la farmaciola a casa"
+   }
+  },
+  {
    "t": "Canvi de cromos i cartes",
    "d": "2027-02-07",
    "h": "10:00",
@@ -447,6 +447,21 @@
    }
   },
   {
+   "t": "Cafè i Salut: Molins-Cirera et cuida",
+   "d": "2027-03-02",
+   "h": "09:30",
+   "v": "Centre Cívic Molins",
+   "b": "molins",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/copy_of_cafe-i-salut-molins-cirera-et-cuida-11",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "Parlem de documents preventius"
+   }
+  },
+  {
    "t": "Cafè Comunitari",
    "d": "2027-03-12",
    "h": "09:00",
@@ -478,36 +493,6 @@
     "ca": ""
    },
    "e": "2026-12-22"
-  },
-  {
-   "t": "Ball dissabtes",
-   "d": "2026-12-05",
-   "h": "16:00",
-   "v": "Centre Cívic Espai Gatassa",
-   "b": "cerda",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy42_of_ball-dissabtes",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Balls de saló",
-   "d": "2026-12-05",
-   "h": "17:15",
-   "v": "Centre Cívic Rocafonda",
-   "b": "roca",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_balls-de-salo-1",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Ioga",
@@ -4959,6 +4944,36 @@
    "k": false,
    "p": null,
    "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy49_of_reforc-de-catala-i-arab",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Gimdance",
+   "d": "2027-01-13",
+   "h": "17:00",
+   "v": "Centre Cívic Rocafonda",
+   "b": "roca",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy19_of_gimdance-1",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Taller radio teatre",
+   "d": "2027-01-13",
+   "h": "17:00",
+   "v": "Centre Cívic Espai Gatassa",
+   "b": "cerda",
+   "c": "escena",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy27_of_taller-radio-teatre",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
