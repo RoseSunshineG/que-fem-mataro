@@ -3,22 +3,6 @@
  "plone:culturamataro": [],
  "plone:entitats": [
   {
-   "t": "Exposició \"Solituds\" de Santi Clavell",
-   "d": "2026-11-06",
-   "h": "",
-   "v": "Col·legi de l'Arquitectura Tècnica de Barcelona (CATEB) (Pl. de Can Xammar",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/exposicio-solituds-de-santi-clavell",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-06"
-  },
-  {
    "t": "Exposició «Vides Diverses»",
    "d": "2026-11-23",
    "h": "09:00",
@@ -81,52 +65,6 @@
     "ca": "“Volar Colors” de Raquel Velázquez “Macramé” de Meritxell Nadal"
    },
    "e": "2026-12-22"
-  },
-  {
-   "t": "Voluntariat per la llengua (VxL)",
-   "d": "2026-12-05",
-   "h": "",
-   "v": "CNL del Maresme",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/voluntariat-per-la-llengua-vxl",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Fes-te voluntari lingüístic i ajuda les persones que aprenen a parlar en català!"
-   },
-   "e": "2026-12-06"
-  },
-  {
-   "t": "Intercanvi de cromos",
-   "d": "2026-12-06",
-   "h": "10:00",
-   "v": "Casa de la Palmera: C",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/copy_of_intercanvi-de-cromos-7",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Canvi de cromos i cartes",
-   "d": "2026-12-06",
-   "h": "10:00",
-   "v": "Casa de la Palmera",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/canvi-de-cromos-i-cartes",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Futbol Mascuí i Femení // La lliga 2026-27."
-   }
   },
   {
    "t": "Letras que suenan",

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T13:34+00:00",
+ "updated": "2026-12-07T15:28+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-06T13:34+00:00"
+   "at": "2026-12-07T15:28+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,28 +24,28 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 31,
-   "at": "2026-12-06T13:34+00:00"
+   "n": 27,
+   "at": "2026-12-07T15:28+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-06T13:34+00:00"
+   "at": "2026-12-07T15:28+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
    "n": 18,
-   "at": "2026-12-06T13:34+00:00"
+   "at": "2026-12-07T15:28+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-06T13:34+00:00"
+   "at": "2026-12-07T15:28+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-06T13:34+00:00"
+   "at": "2026-12-07T15:28+00:00"
   }
  },
  "events": [
@@ -80,22 +80,6 @@
     "ca": ""
    },
    "e": "2026-12-18"
-  },
-  {
-   "t": "Exposició \"Solituds\" de Santi Clavell",
-   "d": "2026-11-06",
-   "h": "",
-   "v": "Col·legi de l'Arquitectura Tècnica de Barcelona (CATEB) (Pl. de Can Xammar",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/exposicio-solituds-de-santi-clavell",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-06"
   },
   {
    "t": "Exposició «Vides Diverses»",
@@ -192,37 +176,6 @@
     "ca": ""
    },
    "e": "2026-12-18"
-  },
-  {
-   "t": "Voluntariat per la llengua (VxL)",
-   "d": "2026-12-05",
-   "h": "",
-   "v": "CNL del Maresme",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/voluntariat-per-la-llengua-vxl",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Fes-te voluntari lingüístic i ajuda les persones que aprenen a parlar en català!"
-   },
-   "e": "2026-12-06"
-  },
-  {
-   "t": "Intercanvi de cromos",
-   "d": "2026-12-06",
-   "h": "10:00",
-   "v": "Casa de la Palmera: C",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/copy_of_intercanvi-de-cromos-7",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Letras que suenan",
@@ -2182,7 +2135,7 @@
    "b": "diversos",
    "c": "cultura",
    "k": false,
-   "u": "https://entitatsmataro.cat/agenda/canvi-de-cromos-i-cartes",
+   "u": "https://entitatsmataro.cat/agenda/copy_of_canvi-de-cromos-i-cartes",
    "s": "Agenda d'entitats",
    "x": {
     "ca": "Futbol Mascuí i Femení // La lliga 2026-27."
