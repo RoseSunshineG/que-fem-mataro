@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T15:33+00:00",
+ "updated": "2026-12-09T17:58+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-08T15:33+00:00"
+   "at": "2026-12-09T17:58+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -23,29 +23,40 @@
    ]
   },
   "plone:entitats": {
-   "ok": true,
+   "ok": false,
    "n": 26,
-   "at": "2026-12-08T15:33+00:00"
+   "at": "2026-12-08T15:33+00:00",
+   "err": [
+    "https://entitatsmataro.cat restapi → HTTPError: HTTP Error 404: Not Found",
+    "https://entitatsmataro.cat ics → TimeoutError: The read operation timed out",
+    "https://entitatsmataro.cat rss → HTTPError: HTTP Error 404: Not Found",
+    "https://www.entitatsmataro.cat restapi → HTTPError: HTTP Error 404: Not Found",
+    "https://www.entitatsmataro.cat ics → TimeoutError: The read operation timed out",
+    "https://www.entitatsmataro.cat rss → HTTPError: HTTP Error 404: Not Found",
+    "https://entitatsmataro.cat/agenda restapi → HTTPError: HTTP Error 404: Not Found",
+    "https://entitatsmataro.cat/agenda ics → HTTPError: HTTP Error 500: Internal Server Error",
+    "https://entitatsmataro.cat/agenda rss → HTTPError: HTTP Error 404: Not Found"
+   ]
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-08T15:33+00:00"
+   "at": "2026-12-09T17:58+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
    "n": 18,
-   "at": "2026-12-08T15:33+00:00"
+   "at": "2026-12-09T17:58+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-08T15:33+00:00"
+   "at": "2026-12-09T17:58+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-08T15:33+00:00"
+   "at": "2026-12-09T17:58+00:00"
   }
  },
  "events": [
@@ -1223,7 +1234,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy9_of_ioga-matins",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_ioga-matins",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1433,7 +1444,7 @@
    "b": "roca",
    "c": "cultura",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_dones-comartint",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy14_of_dones-comartint",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
