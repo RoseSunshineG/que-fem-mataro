@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T17:58+00:00",
+ "updated": "2026-12-10T19:46+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-09T17:58+00:00"
+   "at": "2026-12-10T19:46+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -23,40 +23,29 @@
    ]
   },
   "plone:entitats": {
-   "ok": false,
-   "n": 26,
-   "at": "2026-12-08T15:33+00:00",
-   "err": [
-    "https://entitatsmataro.cat restapi → HTTPError: HTTP Error 404: Not Found",
-    "https://entitatsmataro.cat ics → TimeoutError: The read operation timed out",
-    "https://entitatsmataro.cat rss → HTTPError: HTTP Error 404: Not Found",
-    "https://www.entitatsmataro.cat restapi → HTTPError: HTTP Error 404: Not Found",
-    "https://www.entitatsmataro.cat ics → TimeoutError: The read operation timed out",
-    "https://www.entitatsmataro.cat rss → HTTPError: HTTP Error 404: Not Found",
-    "https://entitatsmataro.cat/agenda restapi → HTTPError: HTTP Error 404: Not Found",
-    "https://entitatsmataro.cat/agenda ics → HTTPError: HTTP Error 500: Internal Server Error",
-    "https://entitatsmataro.cat/agenda rss → HTTPError: HTTP Error 404: Not Found"
-   ]
+   "ok": true,
+   "n": 43,
+   "at": "2026-12-10T19:46+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-09T17:58+00:00"
+   "at": "2026-12-10T19:46+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
    "n": 18,
-   "at": "2026-12-09T17:58+00:00"
+   "at": "2026-12-10T19:46+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-09T17:58+00:00"
+   "at": "2026-12-10T19:46+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-09T17:58+00:00"
+   "at": "2026-12-10T19:46+00:00"
   }
  },
  "events": [
@@ -173,21 +162,6 @@
    "e": "2026-12-18"
   },
   {
-   "t": "Letras que suenan",
-   "d": "2026-12-09",
-   "h": "16:00",
-   "v": "Centre Cívic Espai Gatassa (C. de Josep Monserrat Cuadrada",
-   "b": "cerda",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/letras-que-suenan",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
    "t": "Reunió Informativa Renovació de la xarxa de clavegueram i reurbanització del carrer de Josep M. Pellicer",
    "d": "2026-12-10",
    "h": "18:30",
@@ -198,21 +172,6 @@
    "p": null,
    "u": "https://entitatsmataro.cat/agenda/reunio-informativa-renovacio-de-la-xarxa-de-clavegueram-i-reurbanitzacio-del-carrer-de-josep-m-pellicer",
    "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Taller de Poesia",
-   "d": "2026-12-10",
-   "h": "18:30",
-   "v": "Centre Cívic Espai Gatassa",
-   "b": "cerda",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy2_of_taller-de-poesia",
-   "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
    }
@@ -309,6 +268,21 @@
    "p": null
   },
   {
+   "t": "12 hores d'escacs per La Marató",
+   "d": "2026-12-13",
+   "h": "09:30",
+   "v": "Centre Cívic Molins",
+   "b": "molins",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/12-hores-descacs-per-la-marato",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
    "t": "Concert “Al voltant de Nadal”",
    "d": "2026-12-13",
    "h": "12:00",
@@ -318,6 +292,21 @@
    "k": false,
    "p": null,
    "u": "https://entitatsmataro.cat/agenda/concert-201cal-voltant-de-nadal201d",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Espigolada de Taronja Amarga",
+   "d": "2026-12-15",
+   "h": "09:00",
+   "v": "Parc de la Roda d'Andalusia",
+   "b": "diversos",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/espigolada-de-taronja-amarga",
    "s": "Agenda d'entitats",
    "x": {
     "ca": ""
@@ -408,6 +397,21 @@
    "e": "2026-12-19"
   },
   {
+   "t": "Celebra el Nadal a l'Espai Gatassa",
+   "d": "2026-12-17",
+   "h": "10:00",
+   "v": "Centre Cívic Espai Gatassa (C. de Josep Monserrat Cuadrada",
+   "b": "cerda",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/celebra-el-nadal-a-lespai-gatassa-3",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
    "t": "És Nadal i a casa hi ha una cadira buida",
    "d": "2026-12-17",
    "h": "17:00",
@@ -435,6 +439,21 @@
    "s": "Agenda d'entitats",
    "x": {
     "ca": "3a edició de l'Escola de Salut de Pediatria"
+   }
+  },
+  {
+   "t": "Reunió Informativa: Renovació de les xarxes d’abastament d’aigua potable i de clavegueram i reurbanització del carrer de Sant Cugat",
+   "d": "2026-12-17",
+   "h": "18:00",
+   "v": "Centre Cívic Pla d'en Boet",
+   "b": "boet",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/reunio-informativa-renovacio-de-les-xarxes-d2019abastament-d2019aigua-potable-i-de-clavegueram-i-reurbanitzacio-del-carrer-de-sant-cugat-1",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
    }
   },
   {
@@ -843,6 +862,21 @@
    }
   },
   {
+   "t": "Gimnàstica de manteniment",
+   "d": "2027-01-15",
+   "h": "09:00",
+   "v": "Centre Cívic Rocafonda",
+   "b": "roca",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy76_of_gimnastica-de-manteniment-2",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
    "t": "Cuidem junts: Primers auxilis en pediatria",
    "d": "2027-01-20",
    "h": "17:30",
@@ -1098,6 +1132,20 @@
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": "Classes de ball Country"
+   }
+  },
+  {
+   "t": "Màgia per a principiants",
+   "wd": 1,
+   "h": "18:00",
+   "v": "Centre Cívic Molins",
+   "b": "molins",
+   "c": "cultura",
+   "k": false,
+   "u": "https://entitatsmataro.cat/agenda/magia-per-a-principiants",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "1a Edició"
    }
   },
   {
@@ -1528,7 +1576,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy46_of_aula-de-recerca-de-feina",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy48_of_aula-de-recerca-de-feina",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1542,7 +1590,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy74_of_autonomia-de-la-llar",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy76_of_autonomia-de-la-llar",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1556,7 +1604,7 @@
    "b": "molins",
    "c": "escena",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy_of_taller-de-teatre-comunitari",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy2_of_taller-de-teatre-comunitari",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1570,7 +1618,7 @@
    "b": "cerda",
    "c": "cultura",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy23_of_patchwork-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy24_of_patchwork-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1584,7 +1632,7 @@
    "b": "boet",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy29_of_curs-de-catala",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy31_of_curs-de-catala",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1598,7 +1646,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy40_of_cursos-de-catala",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy12_of_cursos-de-catala",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1612,7 +1660,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy58_of_gimdance-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_gimdance-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1626,7 +1674,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy40_of_reforc-de-catala-i-arab",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy43_of_reforc-de-catala-i-arab",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1640,7 +1688,7 @@
    "b": "cerda",
    "c": "escena",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy24_of_taller-radio-teatre",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy25_of_taller-radio-teatre",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1654,7 +1702,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_zumba-4",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_zumba-4",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1668,7 +1716,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy52_of_classes-balls-de-salo-en-linea",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy53_of_classes-balls-de-salo-en-linea",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1682,7 +1730,7 @@
    "b": "boet",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy12_of_ioga-4",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_ioga-4",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1696,7 +1744,7 @@
    "b": "boet",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_formacio",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy14_of_formacio",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1710,7 +1758,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy24_of_taller-de-ball-de-salo",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy25_of_taller-de-ball-de-salo",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1724,7 +1772,7 @@
    "b": "diversos",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy8_of_reiki-2",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy2_of_reiki-2",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1738,7 +1786,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_sevillanes-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy2_of_sevillanes-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1752,7 +1800,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy6_of_salsa",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy7_of_salsa",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": "Classes de salsa"
@@ -1924,6 +1972,20 @@
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": "Curs per aprendre a ballar Sevillanes setmanal dijous"
+   }
+  },
+  {
+   "t": "Taller de Poesia",
+   "wd": 4,
+   "h": "18:30",
+   "v": "Centre Cívic Espai Gatassa",
+   "b": "cerda",
+   "c": "taller",
+   "k": false,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy2_of_taller-de-poesia",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
    }
   },
   {
