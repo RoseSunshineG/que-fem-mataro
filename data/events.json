@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T20:59+00:00",
+ "updated": "2026-12-12T19:43+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-11T20:59+00:00"
+   "at": "2026-12-12T19:43+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,13 +24,13 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 44,
-   "at": "2026-12-11T20:59+00:00"
+   "n": 41,
+   "at": "2026-12-12T19:43+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-11T20:59+00:00"
+   "at": "2026-12-12T19:43+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": false,
@@ -169,51 +169,6 @@
     "ca": ""
    },
    "e": "2026-12-18"
-  },
-  {
-   "t": "Cafè Comunitari",
-   "d": "2026-12-11",
-   "h": "09:00",
-   "v": "Centre Cívic Espai Gatassa",
-   "b": "cerda",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/copy8_of_cafe-comunitari-10",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Conversem, compartim i ens cuidem"
-   }
-  },
-  {
-   "t": "Conferència: Memòria viva de la ciutat: El protestantisme a Mataró",
-   "d": "2026-12-11",
-   "h": "19:30",
-   "v": "Nau Gaudí",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/conferencia-memoria-viva-de-la-ciutat-el-protestantisme-a-mataro",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Flamenco i Punt",
-   "d": "2026-12-11",
-   "h": "21:00",
-   "v": "Casal L'Aliança de Mataró",
-   "b": "centre",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/copy3_of_flamenc-i-punt",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Cabaret de circ La Forzuda",
@@ -2054,7 +2009,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_balls-en-linia-3",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_balls-en-linia-3",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2068,7 +2023,7 @@
    "b": "molins",
    "c": "escena",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_creacio-despectacles-de-teatre",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_creacio-despectacles-de-teatre",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2082,7 +2037,7 @@
    "b": "cerda",
    "c": "musica",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy53_of_coral",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy55_of_coral",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2096,7 +2051,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy41_of_reforc-de-catala-i-arab",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy44_of_reforc-de-catala-i-arab",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2110,7 +2065,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy18_of_classes-de-conversa-dangles-nivell-avancat",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy19_of_classes-de-conversa-dangles-nivell-avancat",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2124,7 +2079,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy33_of_mindfulness-para-la-salud-i-el-bienestar",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy34_of_mindfulness-para-la-salud-i-el-bienestar",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
