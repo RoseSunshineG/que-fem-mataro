@@ -622,6 +622,21 @@
    "x": {
     "ca": "Temporada V"
    }
+  },
+  {
+   "t": "Màgia per a principiants",
+   "d": "2027-04-12",
+   "h": "18:00",
+   "v": "Centre Cívic Molins",
+   "b": "molins",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/copy13_of_magia-per-a-principiants",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "1a Edició"
+   }
   }
  ],
  "plone:civics": [
@@ -640,36 +655,6 @@
     "ca": ""
    },
    "e": "2026-12-22"
-  },
-  {
-   "t": "Ball dissabtes",
-   "d": "2026-12-12",
-   "h": "16:00",
-   "v": "Centre Cívic Espai Gatassa",
-   "b": "cerda",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy43_of_ball-dissabtes",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Balls de saló",
-   "d": "2026-12-12",
-   "h": "17:15",
-   "v": "Centre Cívic Rocafonda",
-   "b": "roca",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_balls-de-salo-1",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Ioga",
@@ -5124,6 +5109,36 @@
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": "Classes de ball Country"
+   }
+  },
+  {
+   "t": "Àrab infants",
+   "d": "2027-01-18",
+   "h": "18:00",
+   "v": "Cebtre Cívic Cerdanyola",
+   "b": "cerda",
+   "c": "taller",
+   "k": true,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy25_of_arab-infants",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Taller de màgia",
+   "d": "2027-01-18",
+   "h": "18:30",
+   "v": "Centre Cívic Espai Gatassa",
+   "b": "cerda",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy57_of_taller-de-magia-1",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
    }
   }
  ],

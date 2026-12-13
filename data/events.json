@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T19:43+00:00",
+ "updated": "2026-12-13T19:10+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-12T19:43+00:00"
+   "at": "2026-12-13T19:10+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,13 +24,13 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 41,
-   "at": "2026-12-12T19:43+00:00"
+   "n": 42,
+   "at": "2026-12-13T19:10+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-12T19:43+00:00"
+   "at": "2026-12-13T19:10+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": false,
@@ -169,29 +169,6 @@
     "ca": ""
    },
    "e": "2026-12-18"
-  },
-  {
-   "t": "Cabaret de circ La Forzuda",
-   "d": "2026-12-12",
-   "h": "20:00",
-   "v": "La Forzuda Pizza i Circ, Carrer de Sant Pere, 31",
-   "b": "centre",
-   "c": "escena",
-   "k": false,
-   "u": "https://www.instagram.com/laforzudapizzaicirc/",
-   "s": "La Forzuda Pizza i Circ",
-   "tt": {
-    "es": "Cabaret de circo La Forzuda",
-    "en": "La Forzuda circus cabaret",
-    "fr": "Cabaret de cirque La Forzuda"
-   },
-   "x": {
-    "ca": "Cabaret amb números de circ i humor.",
-    "es": "Cabaret con números de circo y humor.",
-    "en": "Cabaret with circus acts and comedy.",
-    "fr": "Cabaret avec numéros de cirque et humour."
-   },
-   "p": null
   },
   {
    "t": "12 hores d'escacs per La Marató",
@@ -2107,7 +2084,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy43_of_ball-dissabtes",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy44_of_ball-dissabtes",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2121,7 +2098,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_balls-de-salo-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy12_of_balls-de-salo-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
