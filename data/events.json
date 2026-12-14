@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T19:10+00:00",
+ "updated": "2026-12-14T20:57+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-13T19:10+00:00"
+   "at": "2026-12-14T20:57+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,20 +24,20 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 42,
-   "at": "2026-12-13T19:10+00:00"
+   "n": 40,
+   "at": "2026-12-14T20:57+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-13T19:10+00:00"
+   "at": "2026-12-14T20:57+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": false,
    "n": 18,
    "at": "2026-12-10T19:46+00:00",
    "err": [
-    "HTTPError: HTTP Error 500: Internal Server Error"
+    "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
    ]
   },
   "diba:actesmuseus": {
@@ -45,7 +45,7 @@
    "n": 0,
    "at": "2026-12-10T19:46+00:00",
    "err": [
-    "HTTPError: HTTP Error 500: Internal Server Error"
+    "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
    ]
   },
   "diba:escenari": {
@@ -53,7 +53,7 @@
    "n": 0,
    "at": "2026-12-10T19:46+00:00",
    "err": [
-    "HTTPError: HTTP Error 500: Internal Server Error"
+    "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
    ]
   }
  },
@@ -169,36 +169,6 @@
     "ca": ""
    },
    "e": "2026-12-18"
-  },
-  {
-   "t": "12 hores d'escacs per La Marató",
-   "d": "2026-12-13",
-   "h": "09:30",
-   "v": "Centre Cívic Molins",
-   "b": "molins",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/12-hores-descacs-per-la-marato",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Concert “Al voltant de Nadal”",
-   "d": "2026-12-13",
-   "h": "12:00",
-   "v": "Les Esmandies Casal de Barri",
-   "b": "diversos",
-   "c": "musica",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/concert-201cal-voltant-de-nadal201d",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Espigolada de Taronja Amarga",
