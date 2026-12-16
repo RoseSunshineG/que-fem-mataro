@@ -173,6 +173,21 @@
    }
   },
   {
+   "t": "Festa de Nadal al Centre Cívic Rocafonda",
+   "d": "2026-12-18",
+   "h": "17:30",
+   "v": "Centre Cívic Rocafonda",
+   "b": "roca",
+   "c": "festa",
+   "k": true,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/festa-de-nadal-al-centre-civic-rocafonda",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "Vine a celebrar el Nadal al Centre Cívic Rocafonda amb una tarda plena d'activitats per a tota la família!"
+   }
+  },
+  {
    "t": "10 anys Caribú 304",
    "d": "2026-12-19",
    "h": "12:00",
@@ -203,6 +218,22 @@
    }
   },
   {
+   "t": "Tió solidari i visita del patge reial",
+   "d": "2026-12-20",
+   "h": "08:00",
+   "v": "Mataró",
+   "b": "diversos",
+   "c": "cultura",
+   "k": true,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/tio-solidari-i-visita-del-patge-reial",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "Aquest Nadal, el barri de Rocafonda es prepara per celebrar les festes amb activitats per a tota la família!"
+   },
+   "e": "2027-01-04"
+  },
+  {
    "t": "Fira d'Artesania",
    "d": "2026-12-20",
    "h": "10:00",
@@ -215,6 +246,36 @@
    "s": "Agenda d'entitats",
    "x": {
     "ca": "Amb 3 tallers especials"
+   }
+  },
+  {
+   "t": "Vermut musical amb Vàndals",
+   "d": "2026-12-20",
+   "h": "11:30",
+   "v": "Plaça de Montserrat Mompart",
+   "b": "diversos",
+   "c": "musica",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/vermut-musical-amb-vandals",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Zambombada Nadalenca",
+   "d": "2026-12-20",
+   "h": "18:00",
+   "v": "Plaça de la Roda D'Andalusia",
+   "b": "diversos",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/zambombada-nadalenca",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "La Llàntia"
    }
   },
   {
