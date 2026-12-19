@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T10:37+00:00",
+ "updated": "2026-12-19T10:05+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-18T10:37+00:00"
+   "at": "2026-12-19T10:05+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,28 +24,28 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 53,
-   "at": "2026-12-18T10:37+00:00"
+   "n": 51,
+   "at": "2026-12-19T10:05+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-18T10:37+00:00"
+   "at": "2026-12-19T10:05+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
-   "n": 39,
-   "at": "2026-12-18T10:37+00:00"
+   "n": 34,
+   "at": "2026-12-19T10:05+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-18T10:37+00:00"
+   "at": "2026-12-19T10:05+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 9,
-   "at": "2026-12-18T10:37+00:00"
+   "at": "2026-12-19T10:05+00:00"
   }
  },
  "events": [
@@ -64,22 +64,6 @@
     "ca": ""
    },
    "e": "2026-12-22"
-  },
-  {
-   "t": "JOVES EN JOC",
-   "d": "2026-10-23",
-   "h": "15:30",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": false,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/joves-en-joc-1",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-18"
   },
   {
    "t": "Exposició d'art itinerant i d'art d'inclusió",
@@ -146,22 +130,6 @@
    "e": "2026-12-22"
   },
   {
-   "t": "Càpsules TIC. Informàtica per a adults",
-   "d": "2026-12-04",
-   "h": "12:00",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": false,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/c%C3%A0psules-tic-desembre",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-18"
-  },
-  {
    "t": "Inscripcions cursos de català",
    "d": "2026-12-17",
    "h": "",
@@ -192,81 +160,6 @@
     "ca": ""
    },
    "e": "2026-12-20"
-  },
-  {
-   "t": "Actuació de Nadal",
-   "d": "2026-12-18",
-   "h": "17:00",
-   "v": "Centre Cívic Espai Gatassa",
-   "b": "cerda",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/actuacio-de-nadal-1",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Club Gomet Vermell",
-   "d": "2026-12-18",
-   "h": "17:30",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": false,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/gomet-vermell-novembre-c%C3%B2pia-",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Festa de Nadal al Centre Cívic Rocafonda",
-   "d": "2026-12-18",
-   "h": "17:30",
-   "v": "Centre Cívic Rocafonda",
-   "b": "roca",
-   "c": "festa",
-   "k": true,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/festa-de-nadal-al-centre-civic-rocafonda",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Vine a celebrar el Nadal al Centre Cívic Rocafonda amb una tarda plena d'activitats per a tota la família!"
-   }
-  },
-  {
-   "t": "BIT Club. Informàtica per a infants",
-   "d": "2026-12-18",
-   "h": "18:00",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/c%C3%A0psules-tic-desembre-c%C3%B2pia-",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Talking about ...",
-   "d": "2026-12-18",
-   "h": "18:00",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": false,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/talking",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "10 anys Caribú 304",
@@ -2413,7 +2306,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_balls-en-linia-3",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy12_of_balls-en-linia-3",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2427,7 +2320,7 @@
    "b": "molins",
    "c": "escena",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_creacio-despectacles-de-teatre",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy19_of_creacio-despectacles-de-teatre",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2441,7 +2334,7 @@
    "b": "cerda",
    "c": "musica",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy55_of_coral",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy57_of_coral",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2455,7 +2348,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy44_of_reforc-de-catala-i-arab",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy47_of_reforc-de-catala-i-arab",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2469,7 +2362,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy19_of_classes-de-conversa-dangles-nivell-avancat",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy30_of_classes-de-conversa-dangles-nivell-avancat",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2483,7 +2376,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy34_of_mindfulness-para-la-salud-i-el-bienestar",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy35_of_mindfulness-para-la-salud-i-el-bienestar",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
