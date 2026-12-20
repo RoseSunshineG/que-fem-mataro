@@ -51,22 +51,6 @@
    "e": "2026-12-22"
   },
   {
-   "t": "Inscripcions cursos de català",
-   "d": "2026-12-17",
-   "h": "",
-   "v": "Centre Cívic Cerdanyola (Pg. de Ramon Berenguer III",
-   "b": "cerda",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/inscripcions-cursos-de-catala",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-19"
-  },
-  {
    "t": "Cerdanyola fa Nadal 2026",
    "d": "2026-12-18",
    "h": "",
@@ -81,36 +65,6 @@
     "ca": ""
    },
    "e": "2026-12-20"
-  },
-  {
-   "t": "10 anys Caribú 304",
-   "d": "2026-12-19",
-   "h": "12:00",
-   "v": "Mataró",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/10-anys-caribu-304",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Especial 200 Nits Lúdiques",
-   "d": "2026-12-19",
-   "h": "16:30",
-   "v": "Espai Jove Pla d'en Boet",
-   "b": "boet",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/especial-200-nits-ludiques",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Esdeveniment especial de cel·lebració"
-   }
   },
   {
    "t": "Tió solidari i visita del patge reial",
@@ -800,51 +754,6 @@
     "ca": ""
    },
    "e": "2026-12-22"
-  },
-  {
-   "t": "Curs de monitora Mataró hivern",
-   "d": "2026-12-19",
-   "h": "10:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy2_of_curs-de-monitora-mataro-hivern",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Ball dissabtes",
-   "d": "2026-12-19",
-   "h": "16:00",
-   "v": "Centre Cívic Espai Gatassa",
-   "b": "cerda",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy44_of_ball-dissabtes",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Balls de saló",
-   "d": "2026-12-19",
-   "h": "17:15",
-   "v": "Centre Cívic Rocafonda",
-   "b": "roca",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy12_of_balls-de-salo-1",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Curs de monitora Mataró hivern",
@@ -5281,6 +5190,51 @@
    "k": true,
    "p": null,
    "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy26_of_arab-infants",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Taller de màgia",
+   "d": "2027-01-25",
+   "h": "18:30",
+   "v": "Centre Cívic Espai Gatassa",
+   "b": "cerda",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy58_of_taller-de-magia-1",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Formació",
+   "d": "2027-01-25",
+   "h": "18:30",
+   "v": "Centre Cívic Pla d'en Boet",
+   "b": "boet",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy28_of_formacio",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Taller de Pintura",
+   "d": "2027-01-25",
+   "h": "19:00",
+   "v": "Espai Jove Pla d'en Boet",
+   "b": "boet",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy9_of_taller-de-pintura",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""

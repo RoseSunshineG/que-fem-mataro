@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T10:05+00:00",
+ "updated": "2026-12-20T10:11+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-19T10:05+00:00"
+   "at": "2026-12-20T10:11+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,28 +24,28 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 51,
-   "at": "2026-12-19T10:05+00:00"
+   "n": 48,
+   "at": "2026-12-20T10:11+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-19T10:05+00:00"
+   "at": "2026-12-20T10:11+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
    "n": 34,
-   "at": "2026-12-19T10:05+00:00"
+   "at": "2026-12-20T10:11+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-19T10:05+00:00"
+   "at": "2026-12-20T10:11+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 9,
-   "at": "2026-12-19T10:05+00:00"
+   "at": "2026-12-20T10:11+00:00"
   }
  },
  "events": [
@@ -130,22 +130,6 @@
    "e": "2026-12-22"
   },
   {
-   "t": "Inscripcions cursos de català",
-   "d": "2026-12-17",
-   "h": "",
-   "v": "Centre Cívic Cerdanyola (Pg. de Ramon Berenguer III",
-   "b": "cerda",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/inscripcions-cursos-de-catala",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-19"
-  },
-  {
    "t": "Cerdanyola fa Nadal 2026",
    "d": "2026-12-18",
    "h": "",
@@ -160,59 +144,6 @@
     "ca": ""
    },
    "e": "2026-12-20"
-  },
-  {
-   "t": "10 anys Caribú 304",
-   "d": "2026-12-19",
-   "h": "12:00",
-   "v": "Mataró",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/10-anys-caribu-304",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Especial 200 Nits Lúdiques",
-   "d": "2026-12-19",
-   "h": "16:30",
-   "v": "Espai Jove Pla d'en Boet",
-   "b": "boet",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/especial-200-nits-ludiques",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Esdeveniment especial de cel·lebració"
-   }
-  },
-  {
-   "t": "2x2 Impro (improvisació i humor)",
-   "d": "2026-12-19",
-   "h": "20:00",
-   "v": "La Forzuda Pizza i Circ, Carrer de Sant Pere, 31",
-   "b": "centre",
-   "c": "escena",
-   "k": false,
-   "u": "https://www.instagram.com/laforzudapizzaicirc/",
-   "s": "La Forzuda Pizza i Circ",
-   "tt": {
-    "es": "2x2 Impro (improvisación y humor)",
-    "en": "2x2 Impro (improv and comedy)",
-    "fr": "2x2 Impro (improvisation et humour)"
-   },
-   "x": {
-    "ca": "Teatre d'improvisació amb escenes creades al moment.",
-    "es": "Teatro de improvisación con escenas creadas al momento.",
-    "en": "Improv theatre with scenes made up on the spot.",
-    "fr": "Théâtre d'improvisation avec des scènes créées sur le moment."
-   },
-   "p": null
   },
   {
    "t": "Tió solidari i visita del patge reial",
@@ -2390,7 +2321,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy2_of_curs-de-monitora-mataro-hivern",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_curs-de-monitora-mataro-hivern",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2404,7 +2335,7 @@
    "b": "cerda",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy44_of_ball-dissabtes",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy_of_ball-dissabtes",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -2418,7 +2349,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy12_of_balls-de-salo-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy15_of_balls-de-salo-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
