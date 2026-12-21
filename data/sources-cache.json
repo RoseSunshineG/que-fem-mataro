@@ -51,20 +51,20 @@
    "e": "2026-12-22"
   },
   {
-   "t": "Cerdanyola fa Nadal 2026",
+   "t": "Rostros",
    "d": "2026-12-18",
    "h": "",
-   "v": "Plaça Isla Cristina",
-   "b": "diversos",
+   "v": "Casal de la Gen Gran de Cerdanyola (Av. de la Gatassa",
+   "b": "cerda",
    "c": "cultura",
    "k": false,
    "p": null,
-   "u": "https://entitatsmataro.cat/agenda/cerdanyola-fa-nadal-2026",
+   "u": "https://entitatsmataro.cat/agenda/rostros",
    "s": "Agenda d'entitats",
    "x": {
-    "ca": ""
+    "ca": "Exposició"
    },
-   "e": "2026-12-20"
+   "e": "2027-02-27"
   },
   {
    "t": "Tió solidari i visita del patge reial",
@@ -81,51 +81,6 @@
     "ca": "Aquest Nadal, el barri de Rocafonda es prepara per celebrar les festes amb activitats per a tota la família!"
    },
    "e": "2027-01-04"
-  },
-  {
-   "t": "Fira d'Artesania",
-   "d": "2026-12-20",
-   "h": "10:00",
-   "v": "Passeig de la Ciutadania. Nou Parc Central",
-   "b": "pcentral",
-   "c": "fira",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/fira-dartesania-1",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "Amb 3 tallers especials"
-   }
-  },
-  {
-   "t": "Vermut musical amb Vàndals",
-   "d": "2026-12-20",
-   "h": "11:30",
-   "v": "Plaça de Montserrat Mompart",
-   "b": "diversos",
-   "c": "musica",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/vermut-musical-amb-vandals",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Zambombada Nadalenca",
-   "d": "2026-12-20",
-   "h": "18:00",
-   "v": "Plaça de la Roda D'Andalusia",
-   "b": "diversos",
-   "c": "cultura",
-   "k": false,
-   "p": null,
-   "u": "https://entitatsmataro.cat/agenda/zambombada-nadalenca",
-   "s": "Agenda d'entitats",
-   "x": {
-    "ca": "La Llàntia"
-   }
   },
   {
    "t": "Fes la teva clau màgica per als Reis d’orient als barris: Parc de la Llàntia",
@@ -754,21 +709,6 @@
     "ca": ""
    },
    "e": "2026-12-22"
-  },
-  {
-   "t": "Curs de monitora Mataró hivern",
-   "d": "2026-12-20",
-   "h": "10:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy5_of_curs-de-monitora-mataro-hivern",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Ioga",
@@ -5239,6 +5179,21 @@
    "x": {
     "ca": ""
    }
+  },
+  {
+   "t": "Mindfulness",
+   "d": "2027-01-25",
+   "h": "19:00",
+   "v": "Centre Cívic Pla d'en Boet",
+   "b": "boet",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy16_of_mindfulness-1",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
   }
  ],
  "diba:actesbiblioteques": [
@@ -5805,21 +5760,6 @@
    "s": "Espais escènics",
    "x": {
     "ca": "Companyia : Associació Cultural Primera Rèplica Management : Roser Soler 609892308 Direcció : SOLER LLUIS, ROSER"
-   }
-  },
-  {
-   "t": "Ákri",
-   "d": "2026-12-20",
-   "h": "18:00",
-   "v": "Teatre Monumental",
-   "b": "centre",
-   "c": "escena",
-   "k": false,
-   "p": "9 €",
-   "u": "http://culturamataro.cat/",
-   "s": "Espais escènics",
-   "x": {
-    "ca": "Companyia : Manel Rosés Direcció : Mònica (dGira)"
    }
   },
   {
