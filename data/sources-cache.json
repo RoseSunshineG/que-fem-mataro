@@ -302,6 +302,21 @@
    }
   },
   {
+   "t": "El cor té un ritme. Què pasa quan es perd?",
+   "d": "2027-01-20",
+   "h": "17:00",
+   "v": "CASAL CÍVIC I COMUNITARI JAUME TERRADAS",
+   "b": "diversos",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/el-cor-te-un-ritme-que-pasa-quan-es-perd",
+   "s": "Agenda d'entitats",
+   "x": {
+    "ca": "Xerrada a càrrec del Dr. Joan Batlle"
+   }
+  },
+  {
    "t": "Cuidem junts: Primers auxilis en pediatria",
    "d": "2027-01-20",
    "h": "17:30",
@@ -753,21 +768,6 @@
   }
  ],
  "plone:civics": [
-  {
-   "t": "Curs de monitora Mataró hivern",
-   "d": "2026-12-27",
-   "h": "10:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy7_of_curs-de-monitora-mataro-hivern",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
   {
    "t": "Curs de monitora Mataró hivern",
    "d": "2026-12-28",
@@ -5248,6 +5248,21 @@
    "k": false,
    "p": null,
    "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy20_of_aula-de-recerca-de-feina",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Mindfulness",
+   "d": "2027-02-01",
+   "h": "10:15",
+   "v": "Centre Cívic Cabot i Barba",
+   "b": "centre",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy10_of_mindfulness-2",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
