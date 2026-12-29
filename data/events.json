@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T13:13+00:00",
+ "updated": "2026-12-29T12:37+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-28T13:13+00:00"
+   "at": "2026-12-29T12:37+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -25,27 +25,27 @@
   "plone:entitats": {
    "ok": true,
    "n": 50,
-   "at": "2026-12-28T13:13+00:00"
+   "at": "2026-12-29T12:37+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-28T13:13+00:00"
+   "at": "2026-12-29T12:37+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": true,
    "n": 27,
-   "at": "2026-12-28T13:13+00:00"
+   "at": "2026-12-29T12:37+00:00"
   },
   "diba:actesmuseus": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-28T13:13+00:00"
+   "at": "2026-12-29T12:37+00:00"
   },
   "diba:escenari": {
    "ok": true,
    "n": 8,
-   "at": "2026-12-28T13:13+00:00"
+   "at": "2026-12-29T12:37+00:00"
   }
  },
  "events": [
@@ -299,6 +299,21 @@
     "ca": "De 10.30 a 13.30 h i de 17 h a 20 h"
    },
    "e": "2027-01-05"
+  },
+  {
+   "t": "Curs de monitora Mataró hivern",
+   "d": "2027-01-04",
+   "h": "10:00",
+   "v": "Centre Cívic Cabot i Barba",
+   "b": "centre",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy_of_curs-de-monitora-mataro-hivern",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
   },
   {
    "t": "La Pompeu en Joc",
@@ -948,20 +963,6 @@
    }
   },
   {
-   "t": "Curs de monitora Mataró hivern",
-   "wd": 1,
-   "h": "10:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy9_of_curs-de-monitora-mataro-hivern",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
    "t": "Mindfulness",
    "wd": 1,
    "h": "10:15",
@@ -969,7 +970,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy28_of_mindfulness-2",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy29_of_mindfulness-2",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -997,7 +998,7 @@
    "b": "molins",
    "c": "escena",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy16_of_creacio-despectacles-de-teatre",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy17_of_creacio-despectacles-de-teatre",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
