@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T12:37+00:00",
+ "updated": "2026-12-30T11:58+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-29T12:37+00:00"
+   "at": "2026-12-30T11:58+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -24,28 +24,37 @@
   },
   "plone:entitats": {
    "ok": true,
-   "n": 50,
-   "at": "2026-12-29T12:37+00:00"
+   "n": 51,
+   "at": "2026-12-30T11:58+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-29T12:37+00:00"
+   "at": "2026-12-30T11:58+00:00"
   },
   "diba:actesbiblioteques": {
-   "ok": true,
-   "n": 27,
-   "at": "2026-12-29T12:37+00:00"
+   "ok": false,
+   "n": 26,
+   "at": "2026-12-29T12:37+00:00",
+   "err": [
+    "URLError: <urlopen error timed out>"
+   ]
   },
   "diba:actesmuseus": {
-   "ok": true,
+   "ok": false,
    "n": 0,
-   "at": "2026-12-29T12:37+00:00"
+   "at": "2026-12-29T12:37+00:00",
+   "err": [
+    "URLError: <urlopen error timed out>"
+   ]
   },
   "diba:escenari": {
-   "ok": true,
+   "ok": false,
    "n": 8,
-   "at": "2026-12-29T12:37+00:00"
+   "at": "2026-12-29T12:37+00:00",
+   "err": [
+    "URLError: <urlopen error timed out>"
+   ]
   }
  },
  "events": [
@@ -160,21 +169,6 @@
     "ca": ""
    },
    "e": "2026-12-30"
-  },
-  {
-   "t": "Missió Nadal: crea el teu robot!",
-   "d": "2026-12-29",
-   "h": "18:00",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/bibliolab-novembre-c%C3%B2pia-",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Curs de monitora Mataró hivern",
@@ -342,6 +336,21 @@
    "p": null,
    "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_bacenjoc_4-gener-27",
    "s": "Biblioteques de Mataró",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Curs de monitora Mataró hivern",
+   "d": "2027-01-05",
+   "h": "10:00",
+   "v": "Centre Cívic Cabot i Barba",
+   "b": "centre",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_curs-de-monitora-mataro-hivern",
+   "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
    }
@@ -599,6 +608,21 @@
    "p": null,
    "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/hora-del-conte-c%C3%B2pia-1-",
    "s": "Biblioteques de Mataró",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Taller de transformació de taronja amarga",
+   "d": "2027-01-18",
+   "h": "17:00",
+   "v": "Centre Cívic Molins",
+   "b": "molins",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://entitatsmataro.cat/agenda/taller-de-transformacio-de-taronja-amarga",
+   "s": "Agenda d'entitats",
    "x": {
     "ca": ""
    }
@@ -1236,7 +1260,7 @@
    "b": "cerda",
    "c": "cultura",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy57_of_mitja-i-ganxet-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy59_of_mitja-i-ganxet-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1250,7 +1274,7 @@
    "b": "roca",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy12_of_ioga-matins",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_ioga-matins",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1292,7 +1316,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy15_of_classes-balls-de-salo-en-linea",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy16_of_classes-balls-de-salo-en-linea",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1306,21 +1330,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy34_of_classes-de-conversa-dangles-nivell-intermedi",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Curs de monitora Mataró hivern",
-   "wd": 2,
-   "h": "10:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy4_of_curs-de-monitora-mataro-hivern",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy35_of_classes-de-conversa-dangles-nivell-intermedi",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
@@ -1334,7 +1344,7 @@
    "b": "cerda",
    "c": "cultura",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy13_of_dibuix-i-pintura-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy14_of_dibuix-i-pintura-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
