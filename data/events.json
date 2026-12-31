@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T11:58+00:00",
+ "updated": "2026-12-31T12:25+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-30T11:58+00:00"
+   "at": "2026-12-31T12:25+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -25,16 +25,16 @@
   "plone:entitats": {
    "ok": true,
    "n": 51,
-   "at": "2026-12-30T11:58+00:00"
+   "at": "2026-12-31T12:25+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-30T11:58+00:00"
+   "at": "2026-12-31T12:25+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": false,
-   "n": 26,
+   "n": 23,
    "at": "2026-12-29T12:37+00:00",
    "err": [
     "URLError: <urlopen error timed out>"
@@ -137,68 +137,6 @@
     "ca": "Aquest Nadal, el barri de Rocafonda es prepara per celebrar les festes amb activitats per a tota la família!"
    },
    "e": "2027-01-04"
-  },
-  {
-   "t": "La Pompeu en Joc",
-   "d": "2026-12-28",
-   "h": "10:30",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/la-pompeu-en-joc-vacances-nadal-c%C3%B2pia-",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-30"
-  },
-  {
-   "t": "BACenJOC",
-   "d": "2026-12-28",
-   "h": "17:00",
-   "v": "Biblioteca Antoni Comas",
-   "b": "roca",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_bacenjoc_28-desembre-26",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-30"
-  },
-  {
-   "t": "Curs de monitora Mataró hivern",
-   "d": "2026-12-30",
-   "h": "10:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_curs-de-monitora-mataro-hivern",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "L'hora del conte: Low battery show",
-   "d": "2026-12-30",
-   "h": "17:30",
-   "v": "Biblioteca Antoni Comas",
-   "b": "roca",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda.-hc_low-battery-show",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Curs de monitora Mataró hivern",
@@ -1624,7 +1562,7 @@
    "b": "molins",
    "c": "escena",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy30_of_taller-de-teatre-comunitari",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy31_of_taller-de-teatre-comunitari",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""

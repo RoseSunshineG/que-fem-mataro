@@ -784,36 +784,6 @@
  ],
  "plone:civics": [
   {
-   "t": "Curs de monitora Mataró hivern",
-   "d": "2026-12-30",
-   "h": "10:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy11_of_curs-de-monitora-mataro-hivern",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
-   "t": "Taller de teatre comunitari",
-   "d": "2026-12-30",
-   "h": "12:00",
-   "v": "Centre Cívic Molins",
-   "b": "molins",
-   "c": "escena",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy30_of_taller-de-teatre-comunitari",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
-  },
-  {
    "t": "Mitja i ganxet",
    "d": "2026-12-31",
    "h": "09:00",
@@ -5282,25 +5252,39 @@
    "x": {
     "ca": ""
    }
+  },
+  {
+   "t": "Obrador Poli-Art Molins",
+   "d": "2027-02-01",
+   "h": "18:00",
+   "v": "Centre Cívic Molins",
+   "b": "molins",
+   "c": "cultura",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy63_of_obrador-poli-art-molins",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": ""
+   }
+  },
+  {
+   "t": "Ball Country",
+   "d": "2027-02-01",
+   "h": "18:00",
+   "v": "Centre Cívic Rocafonda",
+   "b": "roca",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy22_of_ball-country-1",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": "Classes de ball Country"
+   }
   }
  ],
  "diba:actesbiblioteques": [
-  {
-   "t": "La Pompeu en Joc",
-   "d": "2026-12-28",
-   "h": "10:30",
-   "v": "Biblioteca Pompeu Fabra",
-   "b": "pcentral",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/348608/la-pompeu-en-joc-vacances-nadal-c%C3%B2pia-",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-30"
-  },
   {
    "t": "La Pompeu en Joc",
    "d": "2027-01-04",
@@ -5332,37 +5316,6 @@
     "ca": ""
    },
    "e": "2027-01-13"
-  },
-  {
-   "t": "BACenJOC",
-   "d": "2026-12-28",
-   "h": "17:00",
-   "v": "Biblioteca Antoni Comas",
-   "b": "roca",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda_bacenjoc_28-desembre-26",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   },
-   "e": "2026-12-30"
-  },
-  {
-   "t": "L'hora del conte: Low battery show",
-   "d": "2026-12-30",
-   "h": "17:30",
-   "v": "Biblioteca Antoni Comas",
-   "b": "roca",
-   "c": "biblio",
-   "k": true,
-   "p": null,
-   "u": "https://bibliotecavirtual.diba.cat/detall-esdeveniment/-/contingut/8397079/agenda.-hc_low-battery-show",
-   "s": "Biblioteques de Mataró",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "BACenJOC",
