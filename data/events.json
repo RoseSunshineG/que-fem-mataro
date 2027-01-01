@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T12:25+00:00",
+ "updated": "2027-01-01T12:55+00:00",
  "status": {
   "form": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-31T12:25+00:00"
+   "at": "2027-01-01T12:55+00:00"
   },
   "plone:culturamataro": {
    "ok": false,
@@ -25,12 +25,12 @@
   "plone:entitats": {
    "ok": true,
    "n": 51,
-   "at": "2026-12-31T12:25+00:00"
+   "at": "2027-01-01T12:55+00:00"
   },
   "plone:civics": {
    "ok": true,
    "n": 300,
-   "at": "2026-12-31T12:25+00:00"
+   "at": "2027-01-01T12:55+00:00"
   },
   "diba:actesbiblioteques": {
    "ok": false,
@@ -137,21 +137,6 @@
     "ca": "Aquest Nadal, el barri de Rocafonda es prepara per celebrar les festes amb activitats per a tota la família!"
    },
    "e": "2027-01-04"
-  },
-  {
-   "t": "Curs de monitora Mataró hivern",
-   "d": "2026-12-31",
-   "h": "10:00",
-   "v": "Centre Cívic Cabot i Barba",
-   "b": "centre",
-   "c": "taller",
-   "k": false,
-   "p": null,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy3_of_curs-de-monitora-mataro-hivern",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": ""
-   }
   },
   {
    "t": "Fes la teva clau màgica per als Reis d’orient als barris: Parc de la Llàntia",
@@ -291,6 +276,21 @@
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
+   }
+  },
+  {
+   "t": "Ioga dijous mati",
+   "d": "2027-01-07",
+   "h": "09:30",
+   "v": "Centre Cívic Pla d'en Boet",
+   "b": "boet",
+   "c": "taller",
+   "k": false,
+   "p": null,
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy15_of_ioga-3",
+   "s": "Xarxa d'Equipaments Cívics",
+   "x": {
+    "ca": "Exercicis terapèutics de Ioga"
    }
   },
   {
@@ -1772,24 +1772,10 @@
    "b": "cerda",
    "c": "cultura",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy58_of_mitja-i-ganxet-1",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy60_of_mitja-i-ganxet-1",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
-   }
-  },
-  {
-   "t": "Ioga dijous mati",
-   "wd": 4,
-   "h": "09:30",
-   "v": "Centre Cívic Pla d'en Boet",
-   "b": "boet",
-   "c": "taller",
-   "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy12_of_ioga-3",
-   "s": "Xarxa d'Equipaments Cívics",
-   "x": {
-    "ca": "Exercicis terapèutics de Ioga"
    }
   },
   {
@@ -1800,7 +1786,7 @@
    "b": "centre",
    "c": "taller",
    "k": false,
-   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy29_of_tai-chi",
+   "u": "https://www.mataro.cat/sites/xarxa-dequipaments-civics-xec/agenda/copy30_of_tai-chi",
    "s": "Xarxa d'Equipaments Cívics",
    "x": {
     "ca": ""
